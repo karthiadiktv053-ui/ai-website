@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="AI Infrastructure & MLOps — Build, scale, and manage intelligent systems effortlessly." />
+  <title>AI Infrastructure & MLOps — Aether AI</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="wrap">
+
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>AI</div>
+        <div>
+          <div class="brand-name">Aether AI</div>
+          <div class="brand-sub">AI Infrastructure & MLOps</div>
+        </div>
+      </div>
+
+      <nav class="desktop" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#components">Components</a>
+        <a href="#capabilities">MLOps</a>
+        <a href="#tools">Tech</a>
+        <a href="#case">Case Study</a>
+        <button class="cta-btn" id="request-demo">Request a Demo</button>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+    </header>
+
+    <!-- Mobile menu (hidden by default) -->
+    <nav id="mobileMenu" class="mobile-menu" aria-hidden="true">
+      <a href="#overview">Overview</a>
+      <a href="#components">Components</a>
+      <a href="#capabilities">MLOps</a>
+      <a href="#tools">Tech</a>
+      <a href="#case">Case Study</a>
+      <button class="cta-btn mobile-cta">Request a Demo</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-left">
+        <h1 id="heroTitle">AI Infrastructure & MLOps</h1>
+        <p class="muted-note">
+          Build, scale, and manage intelligent systems effortlessly. Our AI Infrastructure and MLOps solutions streamline model deployment, automate workflows, and ensure continuous improvement across your entire machine learning lifecycle.
+        </p>
+
+        <div class="hero-subtle">
+          <strong>Get Started</strong> &nbsp; · &nbsp; <span class="muted">View Documentation</span>
+        </div>
+
+        <div class="actions">
+          <button class="cta-btn" onclick="location.href='#capabilities'">Get Started</button>
+          <button class="cta-secondary" onclick="location.hash='tools'">View Documentation</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card">
+          <div class="icon-large" aria-hidden>
+            <svg width="140" height="140" viewBox="0 0 24 24" fill="none" aria-hidden>
+              <rect x="2.5" y="3.5" width="19" height="17" rx="2.2" stroke="rgba(8,182,214,0.9)" stroke-width="1.3"/>
+              <path d="M7 9h10M7 13h6" stroke="rgba(8,182,214,0.9)" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-sub">
+            Streamline model packaging, testing and environment deployment. Use reproducible pipelines for production-ready AI.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section id="overview">
+      <div class="section-title">Empowering Scalable AI for Every Enterprise</div>
+      <div class="section-sub">Aether AI provides robust AI infrastructure tailored to your business’s performance needs. From cloud orchestration to edge deployment, we simplify the complexities of AI operations — allowing your teams to focus on innovation instead of infrastructure management.</div>
+    </section>
+
+    <!-- Core Components -->
+    <section id="components">
+      <div class="components-head">
+        <div>
+          <div class="section-title">Built for Performance, Designed for Simplicity</div>
+          <div class="muted-note">Key infrastructure components that power reliable, scalable ML across cloud, hybrid and edge environments.</div>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="cap-card">
+          <div class="cap-row">
+            <div class="small-icon" aria-hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 12h18" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Model Deployment Automation</h4>
+              <p>Streamline model packaging, testing, and deployment across multiple environments with zero downtime.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap-card">
+          <div class="cap-row">
+            <div class="small-icon" aria-hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 6h18v12H3z" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Containerized Workflows</h4>
+              <p>Leverage Kubernetes and Docker-based environments to ensure consistency, scalability, and efficient resource utilization.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap-card">
+          <div class="cap-row">
+            <div class="small-icon" aria-hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Real-Time Monitoring</h4>
+              <p>Get complete visibility into model performance, drift detection, and resource usage through intelligent dashboards.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="cap-card">
+          <div class="cap-row">
+            <div class="small-icon" aria-hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 6h16" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Version Control for Models & Data</h4>
+              <p>Manage every iteration of your model with robust versioning and rollback support, ensuring auditability and compliance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap-card">
+          <div class="cap-row">
+            <div class="small-icon" aria-hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 12H5l7-12z" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Scalable Training Infrastructure</h4>
+              <p>Dynamically allocate GPU/TPU clusters for accelerated training and faster iteration cycles.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap-card">
+          <div class="cap-row">
+            <div class="small-icon" aria-hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 12h18" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Model Governance</h4>
+              <p>Built-in governance ensures compliance, transparency, and fairness across model lifecycles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MLOps Capabilities -->
+    <section id="capabilities">
+      <div class="section-title">Deliver Reliable and Reproducible Machine Learning Pipelines</div>
+      <div class="section-sub">Our MLOps features accelerate development and reduce operational friction with full automation and observability.</div>
+
+      <div class="pills">
+        <span class="pill">Continuous Integration & Deployment (CI/CD)</span>
+        <span class="pill">Experiment Tracking</span>
+        <span class="pill">Automated Retraining</span>
+        <span class="pill">Model Governance</span>
+        <span class="pill">Drift Detection</span>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Continuous Integration & Deployment (CI/CD)</h3>
+          <p class="muted-note">Automate data-to-deployment pipelines for faster iteration cycles. Integrate unit testing, validation gates and canary rollouts for safe production releases.</p>
+
+          <h3>Experiment Tracking</h3>
+          <p class="muted-note">Compare models, hyperparameters, and outcomes effortlessly with centralized experiment metadata and reproducible run histories.</p>
+        </div>
+
+        <div class="card">
+          <h3>Model Governance & Monitoring</h3>
+          <p class="muted-note">Ensure compliance and fairness with policy-driven governance, lineage, and audit trails. Monitor model performance, input distributions, and bias metrics in real time.</p>
+
+          <h3>Scalable Infrastructure</h3>
+          <p class="muted-note">From on-demand GPU clusters to edge microservices, manage cost and latency tradeoffs with automated autoscaling and resource optimization.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools & Technology -->
+    <section id="tools">
+      <div class="section-title">Our Tech Stack</div>
+      <div class="section-sub">We integrate leading technologies to deliver scalable, reliable AI solutions that fit into your existing environment.</div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h4>Model Management & Experimentation</h4>
+          <p class="muted-note">MLflow, Weights & Biases, DVC</p>
+
+          <h4>Workflow Orchestration</h4>
+          <p class="muted-note">Airflow, Kubeflow Pipelines, Dagster, Prefect</p>
+        </div>
+
+        <div class="card">
+          <h4>Infrastructure</h4>
+          <p class="muted-note">Kubernetes, Docker, Terraform, Helm</p>
+
+          <h4>Monitoring & Observability</h4>
+          <p class="muted-note">Prometheus, Grafana, Evidently, OpenTelemetry</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study -->
+    <section id="case">
+      <div class="section-title">How We Helped Scale Enterprise AI</div>
+      <div class="section-sub">Real-world impact from automated MLOps and scaling.</div>
+
+      <div class="card case-card">
+        <div class="case-left">
+          <h4>Retailer — Real-time Personalization</h4>
+          <p class="muted-note">
+            A global retailer reduced model retraining time by <strong>65%</strong> using our automated MLOps pipeline. With dynamic scaling and continuous monitoring, they deployed over 50 production models with zero downtime — transforming analytics into real-time personalization and boosting conversion rates.
+          </p>
+        </div>
+        <div class="case-right">
+          <div class="result-snap">Result snapshot</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Integration & Competitive Edge -->
+    <section>
+      <div class="section-title">Integrate Seamlessly Across Your Stack</div>
+      <div class="section-sub">Connect with popular data tools, CI/CD solutions and cloud providers for unified observability and security.</div>
+
+      <div class="integration-grid">
+        <div class="cap-card">
+          <h4>Multi-Cloud & On-Prem Support</h4>
+          <p class="muted-note">Seamless deployments to AWS, GCP, Azure or private clusters with centralized governance.</p>
+        </div>
+
+        <div class="cap-card">
+          <h4>APIs & Event Driven</h4>
+          <p class="muted-note">Low-latency model inference via REST/gRPC and event-based retraining triggers with streaming data.</p>
+        </div>
+
+        <div class="cap-card">
+          <h4>Security & Compliance</h4>
+          <p class="muted-note">Role-based access, encryption, lineage and audit logs for enterprise compliance needs.</p>
+        </div>
+      </div>
+
+      <div class="competitive">
+        <div class="section-sub" style="margin-top:16px">Competitive Insights</div>
+        <table class="compet-table" aria-label="Competitive Insights table">
+          <thead>
+            <tr>
+              <th>Competitor</th>
+              <th>Focus Area</th>
+              <th>Strength</th>
+              <th>Limitation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>AWS SageMaker</td><td>Managed MLOps Platform</td><td>Enterprise integration, scalability</td><td>Limited deep customization</td></tr>
+            <tr><td>Google Vertex AI</td><td>End-to-End MLOps</td><td>Seamless GCP tools</td><td>Costs at high scale</td></tr>
+            <tr><td>Azure ML</td><td>Enterprise AI Suite</td><td>Security & governance</td><td>Complex initial setup</td></tr>
+            <tr><td>Aether AI (You)</td><td>Unified Infra + Simplicity</td><td>Flexible, hybrid & easy-to-deploy</td><td>Tailored to client needs (requires onboarding)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-wrap">
+      <div class="cta-banner">
+        <div class="content">
+          <div class="cta-title">Ready to Operationalize Your AI?</div>
+          <p class="muted-note">Accelerate your journey from model development to enterprise-scale deployment. Partner with Aether AI’s MLOps experts to unlock seamless automation, monitoring, and performance optimization.</p>
+        </div>
+        <div>
+          <button class="cta-btn" id="request-demo-2">Request a Demo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-left">
+          <div class="brand-mini"><div class="logo">AI</div><div class="brand-name">Aether AI</div></div>
+          <div class="muted-note footer-desc">Aether AI empowers businesses with reliable AI infrastructure and automation pipelines that ensure speed, scalability, and trust across the entire machine learning lifecycle.</div>
+        </div>
+
+        <div class="footer-right">
+          <div class="footer-links">
+            <a href="#">Company</a>
+            <a href="#">Technology</a>
+            <a href="#">AI Infrastructure</a>
+            <a href="#">MLOps</a>
+            <a href="#">Contact</a>
+            <a href="#">Legal</a>
+          </div>
+          <div class="muted-note copyright">© <span id="year"></span> Aether AI. All rights reserved.</div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
